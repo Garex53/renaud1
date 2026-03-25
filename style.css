@@ -1,0 +1,65 @@
+body {
+  margin:0;
+  font-family:Inter, Arial;
+  background:#0a0a0a;
+  color:white;
+  text-align:center;
+}
+
+.app {
+  max-width:500px;
+  margin:auto;
+  padding:10px;
+}
+
+header h1 {
+  margin:5px;
+}
+
+.dev {
+  font-size:12px;
+  opacity:0.6;
+}
+
+#grid {
+  display:grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap:4px;
+  margin:20px 0;
+}
+
+.cell {
+  aspect-ratio:1;
+  font-size:20px;
+  background:#111;
+  border:1px solid #333;
+  color:white;
+  text-align:center;
+}
+
+.cell.active {
+  outline:2px solid red;
+}
+
+.correct {
+  background:#1e7d32;
+}
+
+.topbar {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+button {
+  padding:8px 12px;
+  background:red;
+  border:none;
+  color:white;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.clues {
+  text-align:left;
+}

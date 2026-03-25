@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crosswords by Renaud</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <header>
+    <h1>🧩 Crosswords</h1>
+    <p class="dev">by Renaud</p>
+  </header>
+
+  <div class="topbar">
+    <button onclick="generate()">Nouvelle grille</button>
+    <div id="timer">00:00</div>
+  </div>
+
+  <div id="grid"></div>
+
+  <div class="clues">
+    <h2>Indices</h2>
+    <ul id="cluesList"></ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
